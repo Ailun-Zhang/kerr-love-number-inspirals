@@ -1,6 +1,6 @@
 # Probing Cubic Love Numbers through Black Hole Absorption
 
-[Alan Zhang](https://orcid.org/0009-0000-1187-0755) · [Citation](CITATION.cff) · [Source conventions](observation/SOURCES.md) · [Input checksums](CONTENTS.sha256)
+[Alan Zhang](https://orcid.org/0009-0000-1187-0755) · [Preprint](https://doi.org/10.5281/zenodo.25456419) · [Citation](CITATION.cff) · [Source conventions](observation/SOURCES.md) · [Input checksums](CONTENTS.sha256)
 
 What can a companion's orbit tell us about a nonlinear tide? In a Kerr exterior, exchanging a driving tide with the measured multipole can isolate a pair of logarithmic cubic responses. The sum of their imaginary parts, divided by its Kerr value, equals the stationary quadrupolar torque ratio. The calculation assumes the centered vacuum expansion and a diagonal linear response used in the paper.
 
@@ -58,3 +58,14 @@ Some checks take several minutes. The inputs are finite numerical tables. See th
 * The full-frequency and time-cut examples have different denominators and different allowed uncertainties. The physical scope includes the adopted response families, orbital calibration and detector noise conventions. The calculations neither predict an event rate nor isolate an arbitrary finite cubic Love coefficient.
 
 The optional [Wolfram Language checks](wolfram/) reproduce several analytical and probability steps. The [radial exchange calculation](stationary/exchange_map.wl) reads the same projected coefficients as the Python check. Numerical results may differ in the last digits across linear algebra libraries.
+
+## Related papers
+
+| Study | Preprint | Code |
+|---|---|---|
+| Cubic Love Numbers of Kerr-Newman Black Holes | [Zenodo](https://doi.org/10.5281/zenodo.25248655) | [GitHub](https://github.com/Ailun-Zhang/kerr-newman-love-numbers) |
+| A Radiative Null Test for Cubic Love Numbers of Kerr Black Holes | [Zenodo](https://doi.org/10.5281/zenodo.25456386) | [GitHub](https://github.com/Ailun-Zhang/kerr-love-number-pulses) |
+
+## License
+
+The author’s code and its documentation are available under the [MIT license](LICENSE). The article, original scientific figures and data are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Existing notices and terms for third-party material still apply. See [the data sources and calculation conventions](observation/SOURCES.md).
