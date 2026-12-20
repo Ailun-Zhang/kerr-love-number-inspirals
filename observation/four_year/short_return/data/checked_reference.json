@@ -1,0 +1,11 @@
+{
+  "job": "reference",
+  "all_rows": true,
+  "tested": 95693,
+  "min_raw": 12.84889445501354,
+  "largest_leak": 6.753712466742685e-13,
+  "worst_unit_error": 4.218847493575595e-15,
+  "shifted_Kerr_A105_clock": 509,
+  "shifted_Kerr_A105_shape": 8,
+  "shifted_Kerr_A105_max": 0.3529146177594627
+}

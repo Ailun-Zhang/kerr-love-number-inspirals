@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+type: software
+message: "Please cite the accompanying paper and the version of the code you used."
+title: "Probing Cubic Love Numbers through Black Hole Absorption — code and data"
+version: "0.1.0"
+authors:
+  - family-names: Zhang
+    given-names: Alan
+    orcid: "https://orcid.org/0009-0000-1187-0755"
+repository-code: "https://github.com/Ailun-Zhang/kerr-love-number-inspirals"
+keywords:
+  - tidal Love numbers
+  - Kerr black holes
+  - gravitational waves
+preferred-citation:
+  type: unpublished
+  title: "Probing Cubic Love Numbers through Black Hole Absorption"
+  authors:
+    - family-names: Zhang
+      given-names: Alan
+      orcid: "https://orcid.org/0009-0000-1187-0755"
+  year: 2026

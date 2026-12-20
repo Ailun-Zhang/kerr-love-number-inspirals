@@ -1,0 +1,11 @@
+* text=auto eol=lf
+*.npz binary
+*.npy binary
+*.csv -text
+*.py -text
+*.json -text
+*.wl -text
+
+*.png binary
+*.pdf binary
+*.cff text eol=lf

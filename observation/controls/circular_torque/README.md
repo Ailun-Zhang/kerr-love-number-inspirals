@@ -1,0 +1,9 @@
+# Direct circular torque comparison
+
+Run **python -B check.py** with NumPy, keeping assertions enabled. **check_scales.wl** provides optional symbolic cross-checks in Wolfram Language. Its final rows also contain unrelated single-line and time-cut controls.
+
+The arbitrary-weight upper bound uses the stated multiplicative waveform change, fixed lower-order chirp, x at most 0.15 and absolute response weights at most 650. The Python check uses exact rational coefficients to certify positivity of a degree-34 polynomial on [0,1] by midpoint Bernstein subdivision. The maximum locations, dimensionless prefactor and normal quantile are evaluated in floating point. The required carrier SNR exceeds 2.69 times ten million for the stated comparison.
+
+The example uses an aligned circular source of total detector-frame mass 6000 solar masses, mass ratio 5, distance 1 Gpc, four years and coefficient K=0.363786. Inclination averaging supplies 4/5 at the power level. noise.npz contains effective log frequency and log PSD samples for LISA, Taiji and TianQin computed with the [detector response convention](../../SOURCES.md). TianQin has duty fraction 1/2. The analytic BBO benchmark has effective PSD equal to 5/8 of the Yagi–Seto curve for frequencies from 0.2 Hz to the endpoint. Eight- or eleven-line selection does not enter this calculation.
+
+Comparison targets in reference.csv reproduce a subset of the first four-year S+BBO row of the sensitivity calculation. That row used the unrounded K, so the code allows a relative difference of three parts per million. The gain is the ratio to the quadrature combination of the two independently fitted distances. The millihertz-only residual is negligible in the denominator. A common fit gives 2.45 and splitting gain, phase and clock gives 2.41. Absolute joint distance is only 0.00217 at the stated distance.

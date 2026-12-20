@@ -1,0 +1,8 @@
+no lift certificate reference edge 0.05 extra PSD fraction 2.0 largest step 3.188242921 >= pi
+no lift certificate reference edge 0.05 extra PSD fraction 3.0 largest step 3.810181344 >= pi
+no lift certificate reference edge 0.05 extra PSD fraction 5.0 largest step 7.154602389 >= pi
+no lift certificate reference edge 0.05 extra PSD fraction 10.0 largest step 14.240580293 >= pi
+no lift certificate dense edge 0.05 extra PSD fraction 2.0 largest step 3.188593768 >= pi
+no lift certificate dense edge 0.05 extra PSD fraction 3.0 largest step 3.810216432 >= pi
+no lift certificate dense edge 0.05 extra PSD fraction 5.0 largest step 7.154629171 >= pi
+no lift certificate dense edge 0.05 extra PSD fraction 10.0 largest step 14.240599301 >= pi

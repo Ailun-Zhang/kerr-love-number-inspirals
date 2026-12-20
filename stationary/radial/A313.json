@@ -1,0 +1,55 @@
+{
+ "inputs": [
+  [
+   2,
+   0
+  ],
+  [
+   2,
+   2
+  ],
+  [
+   3,
+   1
+  ]
+ ],
+ "test": [
+  3,
+  3
+ ],
+ "multiplicity": 1,
+ "alpha": [
+  "-896/1485",
+  "-512/135"
+ ],
+ "folded": [
+  "-1024/22275",
+  "-7424/10395",
+  "-54272/17325",
+  "-8192/2835"
+ ],
+ "components": {
+  "3": [
+   "-1024/22275",
+   "-7424/10395",
+   "-54272/17325",
+   "-8192/2835"
+  ]
+ },
+ "pole": 0,
+ "secs": 29.910483837127686,
+ "depth": 13,
+ "sources": {
+  "kerr_scan.py": "9100b9329d1ebf2e1150067fafe5daa56269b568602fa2799df446d20e465724",
+  "balance.py": "7be2d8675285d8333128f27b458b937612e894a6ddbff194303de2b8253cab8c",
+  "coupled_verify.py": "5db457b152844338da2e342df64d9506fd5e3e68242ec88644ca2d3d0121717f",
+  "cross.py": "d6eebd93e99ec980956c7bbd5aee80b4ae3070ba3859251022e54dfc80308802",
+  "electro.py": "6789c76a29a5f24b2929d2f74c0c7b3a144ba65f771617745ce53960f53172a8",
+  "family.py": "d85cd7105a11f073db1e375791749f4cfa0463968170da40f363569747a8a80c",
+  "hertz.py": "f37a8b2e403694fd64ba95714239b41470c5d15e3edc8d877df0ffc9f08710f6",
+  "orbit.py": "b33ee3b2ba260eaf94d5eea29cd71e8a02be23ca8a3b2d90758a7ea871377e53",
+  "project.py": "bf15c1ce7ee500b6fc8f7daaf0568d38095ea2ee56f7e274824cd3d17237d1d6",
+  "recur.py": "2c5ee2abf79074c02c8427ecd53ca1ec143757dad72b2e0ab1107442dfbaa21a",
+  "solids.py": "48c9e3e848222670dfeba525a61fd6bd025e3531ad812a1a9fdfb6a4275f62bd"
+ }
+}
